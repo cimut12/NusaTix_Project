@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+:root{--navy:#14213d;--blue:#3157d5}*{font-family:'Plus Jakarta Sans',sans-serif}body{background:#f5f7fb;color:var(--navy)}
+.nav-main{background:#14213d;padding:16px 0}.hero{padding:78px 0 86px;background:linear-gradient(120deg,#14213d,#3157d5);color:#fff}
+.hero h1{font-size:clamp(2.1rem,5vw,3.5rem);font-weight:800}.hero p{max-width:650px;color:#e1e8ff}
+.section-title{font-weight:800;letter-spacing:-.5px}.destination-card,.form-card,.login-card{border:0;border-radius:18px;overflow:hidden;box-shadow:0 10px 35px #172a4f12}
+.poster{height:210px;object-fit:cover;background:#e8edf6}.destination-card .card-body{padding:22px}.price{color:#3157d5;font-size:1.1rem}
+.btn-primary{background:#3157d5;border-color:#3157d5;font-weight:600}.btn-primary:hover{background:#2445b7;border-color:#2445b7}
+.footer{color:#778196;background:#fff}.form-control,.form-select{padding:11px 13px;border-radius:10px}.form-label{font-weight:600}
+.login-bg{background:linear-gradient(135deg,#14213d,#3157d5);min-height:100vh}.login-card{max-width:460px;margin-top:5vh}
+.stat-card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 8px 25px #172a4f0d}.stat-card span{display:block;color:#687386;font-size:.9rem}.stat-card strong{display:block;font-size:2rem;margin-top:6px}
+.proof-thumb{width:64px;height:54px;object-fit:cover;border-radius:8px;border:1px solid #e2e7ef}.table{font-size:.88rem}.table thead th{white-space:nowrap;color:#687386;font-size:.78rem;text-transform:uppercase}
+.success-icon{width:64px;height:64px;border-radius:50%;background:#d9f8e7;color:#159653;display:grid;place-items:center;font-size:2rem;font-weight:800;margin:auto}
